@@ -1,4 +1,4 @@
-inmanta-module-std==9.0.2
+inmanta-module-std==10.0.0
 inmanta-module-config==0.8.0
 inmanta-module-files==2.14.1
 inmanta-dev-dependencies==2.228.0
